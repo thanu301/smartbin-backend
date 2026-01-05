@@ -1,0 +1,52 @@
+if a package is missing, go to the python terminal and do
+py -m pip install packagename
+
+to run the code, make sure you are clicked on the python terminal
+open it with ctrl+shift+~
+~ is next to the 1 key (~`)
+
+1. partner needs to immediately develop the mechanism to send an image filepath to you
+2. partner needs to give her codebase to you (you will give this to chatgpt to help you build your backend)
+3. partner will continue designing the frontend, but you work can continue because she has built the core functionality that you are part interacts with
+
+
+Partner responsibilities:
+- partner builds frontend website
+- partner builds feature to select image from computer
+- partner's code gets IMAGE PATH and sends it to your code
+- parnter should take the answer from your code and display it
+- partner's code must work with a python backend
+
+Thanu responsibilities:
+- take IMAGE PATH from partner's code and pass it into the model
+- design the prompt to be more structured and tailored to the product
+- parse/extract the GPT response and send that to the partner
+
+
+"Which bin should I put this garbage in? Recycling or trash bin?"
+-> make this better and fit SmartBin
+-> think of the user flow, and what they want to select
+-> keep the persona of the user in mind
+-> incorporate some 'cute' things into the prompt
+-> make output specific, i.e., tell chat to respond in a consistent way
+Example:
+Always respond in the following Format:
+
+Bin: <Recycling, Waste, etc.>
+Fact: <Interesting fact>
+
+Example:
+
+"You are a waste management expert. You will be given an image of garbage and 
+you must decide where to throw that garbage away. This is in Germany.
+
+The options are typically:
+1. Recycling
+2. waste
+3. glass
+4. biohazard
+5. other
+
+Please inform the user which bin they should take their garbage to.
+
+Please also include an interesting fact related to the environment, recylcing, and waste management specific to the items in the image."
