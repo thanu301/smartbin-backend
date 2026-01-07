@@ -1,25 +1,3 @@
-# steps
-# 1. design core functionality in this script
-# 2. wait for partner to finish the functionality that passes you a file path
-# 3. ask chat to take this script (and prompt.py) and your partners code to turn this script
-#    into a working backend
-# 4. dont let chat modify her part, only your part
-
-#Process:
-# 1. take image
-# 2. convert image
-# 3. make gpt request
-# 4. parse output
-# 5. send output to partner
-
-# Tasks
-# 1. check model alternatives to gpt-5-nano
-# 2. add error handling to json parsing
-# 3. improve prompt in prompt.py, especially cute fact
-# 4. define everything in the json output within the prompt. 
-#    it should all be specific to smartbin
-
-
 from openai import OpenAI
 from dotenv import load_dotenv
 from prompt import PROMPT, INSTRUCTIONS
